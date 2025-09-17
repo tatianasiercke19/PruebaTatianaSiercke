@@ -1,0 +1,92 @@
+body{
+    background-color: beige;
+}
+
+.colortext{
+    color: #2487ce
+}
+
+.fondo1_imagen {
+    background-image: url(../img/geometric\ copy.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.tamaño_vertical{
+    height: 500px;
+}
+
+.bgcolor{
+    background-color: #2487ce;
+}
+
+.color{
+    color: #124265;
+}
+
+.color_2 {
+  color: #2487ce 
+}
+
+.backgroundcolorwhite{
+    background-color: white;
+}
+
+.padding{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.padding_2{
+    padding-bottom: 20px;
+}
+
+#Hero_1{
+    text-align: center;
+    background-color:  #2487ce;
+    color: white;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.white_text{
+    color: white;
+}
+
+#Hero_2{
+    text-align: center;
+    color: #124265;
+    margin-top: 50px;
+}
+
+.margin{
+    margin-bottom: 50px;
+}
+
+.black_text{
+    color: black;
+}
+
+.icono_grande{
+font-size: 50px;
+}
+
+.azulito{
+   color: #2487ce ; 
+}
+
+.fondoimagen{
+    background-image: url(../img/patrocinadores.webp);
+    background-size: cover ;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.tamaño_vertical_2{
+    height: 350px;
+}
+
+.margin_2{
+    margin-bottom: 20px;
+}
